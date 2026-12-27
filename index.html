@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheila Barroso, portfólio</title>
+<meta name="claude:search" content="Portfólio de uma desenvolvedora de apps mobile e sites, em azul-marinho. Traz apresentação com um celular e um navegador desenhados, sobre mim, habilidades, projetos com dois apps e três sites, cada um com página própria para conhecer e acessar, e contatos. Parecido com portfólios de desenvolvedores front-end, com cards de projeto e botões de acesso.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1a33;--bg2:#0e2242;--card:#13294f;--line:#24426f;--ink:#eef4ff;--mut:#a9bbd9;--sky:#6cc3ff;--blue:#2f6fe0;--disp:"Sora",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--disp);line-height:1.08;margin:0;font-weight:700}
+h2{font-size:clamp(28px,4vw,40px);text-align:center}
+p{margin:0}a{color:inherit}img{max-width:100%;display:block}
+.band{padding-block:clamp(56px,8vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin-inline:auto}
+.lead{color:var(--mut);max-width:62ch;margin:14px auto 0;text-align:center}
+.btn{font:inherit;font-weight:700;min-height:46px;padding:10px 22px;border-radius:12px;border:2px solid var(--line);background:none;color:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+.btn.pri{background:var(--sky);border-color:var(--sky);color:#06142a}
+.btn:hover{border-color:var(--sky)}
+.btn[aria-disabled=true]{opacity:.55;cursor:not-allowed;border-style:dashed}
+.slot{display:inline-block;border:1.5px dashed currentColor;border-radius:8px;padding:1px 10px;opacity:.7;font-style:italic}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:rgb(10 26 51/.94);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px;flex-wrap:wrap}
+.logo{font-family:var(--disp);font-weight:700;font-size:19px;text-decoration:none}
+.logo span{color:var(--sky)}
+nav{display:flex;gap:2px;overflow-x:auto}
+nav a{text-decoration:none;padding:10px 12px;border-radius:10px;white-space:nowrap;color:var(--mut)}
+nav a:hover{color:var(--ink);background:var(--card)}
+@media(max-width:640px){header .wrap{padding-block:8px}nav{width:100%}}
+</style>
+<header class="band" style="padding-block:0">
+  <div class="wrap">
+    <a class="logo" href="#inicio">Sheila<span>.</span>dev</a>
+    <nav aria-label="Seções">
+      <a href="#sobre">Sobre</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+
+<style>
+.hero{overflow:hidden;background:radial-gradient(circle at 78% 45%,#143563 0,var(--bg) 60%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,72px);align-items:center;min-height:min(78vh,640px)}
+.hi{font-size:clamp(20px,2.2vw,26px);color:var(--mut);font-family:var(--disp);font-weight:400}
+.hero h1{font-size:clamp(40px,6vw,64px);margin-top:6px}
+.role{font-family:var(--disp);font-weight:600;color:var(--sky);font-size:clamp(19px,2vw,24px);margin-top:14px}
+.hero p.t{margin-top:18px;max-width:46ch;color:var(--mut)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.soc{display:flex;gap:10px;margin-top:22px}
+.soc a{width:46px;height:46px;border-radius:12px;border:1.5px solid var(--line);display:grid;place-items:center}
+.soc a:hover{border-color:var(--sky)}
+.soc svg{width:22px;height:22px;fill:var(--ink)}
+.art{width:100%;height:auto;overflow:visible}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0}.art{max-width:520px;margin-inline:auto}}
+@media(prefers-reduced-motion:no-preference){.orb{animation:spin 40s linear infinite;transform-origin:395px 250px}@keyframes spin{to{rotate:360deg}}}
+</style>
+<section class="band hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <p class="hi">Olá, eu sou a</p>
+      <h1>Sheila Barroso</h1>
+      <p class="role">Desenvolvedora mobile e web</p>
+      <p class="t">Aqui você encontra os apps e sites que desenvolvi. Cada projeto tem uma página própria, com o que ele faz e onde baixar ou acessar.</p>
+      <div class="cta">
+        <a class="btn pri" href="#projetos">Ver projetos</a>
+        <a class="btn" href="#contato">Entrar em contato</a>
+      </div>
+      <div class="soc" id="soc"></div>
+    </div>
+    <svg class="art" viewBox="0 0 560 460" role="img" aria-label="Ilustração de um navegador e de um celular com telas de aplicativo">
+      <circle cx="395" cy="250" r="200" fill="#163a6e"/>
+      <g class="orb"><circle cx="395" cy="50" r="9" fill="#6cc3ff"/><circle cx="595" cy="250" r="6" fill="#ffffff" opacity=".6"/><circle cx="215" cy="335" r="7" fill="#6cc3ff" opacity=".8"/></g>
+      <rect x="18" y="58" width="370" height="270" rx="18" fill="#030b1a" opacity=".55" transform="translate(10 16)"/>
+      <rect x="18" y="58" width="370" height="270" rx="18" fill="#ffffff"/>
+      <path d="M18 76a18 18 0 0 1 18-18h334a18 18 0 0 1 18 18v20H18z" fill="#e3ecf8"/>
+      <circle cx="40" cy="77" r="5" fill="#ff6b8b"/><circle cx="56" cy="77" r="5" fill="#ffc94d"/><circle cx="72" cy="77" r="5" fill="#2ec4a6"/>
+      <rect x="92" y="70" width="270" height="14" rx="7" fill="#ffffff"/>
+      <rect x="44" y="114" width="70" height="10" rx="5" fill="#0a1a33"/>
+      <rect x="250" y="116" width="30" height="6" rx="3" fill="#c4d3ea"/><rect x="290" y="116" width="30" height="6" rx="3" fill="#c4d3ea"/><rect x="330" y="116" width="30" height="6" rx="3" fill="#c4d3ea"/>
+      <rect x="44" y="146" width="190" height="16" rx="8" fill="#0a1a33"/>
+      <rect x="44" y="170" width="130" height="16" rx="8" fill="#0a1a33"/>
+      <rect x="44" y="200" width="160" height="7" rx="3.5" fill="#c4d3ea"/>
+      <rect x="44" y="222" width="78" height="24" rx="12" fill="#6cc3ff"/>
+      <rect x="252" y="140" width="110" height="106" rx="14" fill="#e3ecf8"/>
+      <circle cx="307" cy="182" r="22" fill="#2f6fe0"/><rect x="272" y="216" width="70" height="8" rx="4" fill="#c4d3ea"/>
+      <rect x="44" y="264" width="98" height="46" rx="10" fill="#dff0ff"/><rect x="154" y="264" width="98" height="46" rx="10" fill="#e6ecfb"/><rect x="264" y="264" width="98" height="46" rx="10" fill="#d9f3f7"/>
+      <rect x="366" y="128" width="176" height="320" rx="30" fill="#030b1a" opacity=".6" transform="translate(10 12)"/>
+      <rect x="366" y="128" width="176" height="320" rx="30" fill="#06142a" stroke="#24426f" stroke-width="2"/>
+      <rect x="376" y="138" width="156" height="300" rx="22" fill="#f4f8ff"/>
+      <rect x="430" y="146" width="48" height="10" rx="5" fill="#06142a"/>
+      <text x="390" y="186" font-family="Sora,sans-serif" font-weight="700" font-size="14" fill="#0a1a33">Olá!</text>
+      <rect x="390" y="196" width="90" height="7" rx="3.5" fill="#c4d3ea"/>
+      <rect x="390" y="216" width="128" height="62" rx="14" fill="#2f6fe0"/>
+      <rect x="402" y="230" width="60" height="8" rx="4" fill="#ffffff"/><rect x="402" y="246" width="40" height="8" rx="4" fill="#6cc3ff"/>
+      <g fill="#ffffff"><rect x="390" y="290" width="128" height="34" rx="10"/><rect x="390" y="332" width="128" height="34" rx="10"/></g>
+      <rect x="398" y="297" width="20" height="20" rx="6" fill="#e6ecfb"/><rect x="426" y="303" width="70" height="7" rx="3.5" fill="#c4d3ea"/>
+      <rect x="398" y="339" width="20" height="20" rx="6" fill="#d9f3f7"/><rect x="426" y="345" width="56" height="7" rx="3.5" fill="#c4d3ea"/>
+      <rect x="390" y="378" width="128" height="40" rx="12" fill="#0a1a33"/>
+      <text x="454" y="403" text-anchor="middle" font-family="Sora,sans-serif" font-weight="600" font-size="12" fill="#fff">Começar</text>
+    </svg>
+  </div>
+</section>
+
+<style>
+#sobre{background:var(--bg2)}
+.about{max-width:780px;margin:22px auto 0;text-align:center;display:grid;gap:14px;color:var(--mut)}
+.about strong{color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.facts b{display:block;font-family:var(--disp);font-size:clamp(17px,1.8vw,20px);margin-bottom:4px}
+.facts span{color:var(--mut);font-size:15px}
+.facts small{display:block;color:var(--sky);font-weight:700;font-size:14px;margin-bottom:6px}
+@media(max-width:760px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="sobre">
+  <div class="wrap">
+    <h2>Sobre mim</h2>
+    <div class="about">
+      <p>Sou <strong>desenvolvedora</strong> e estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> na Universidade Federal do Cariri. Gosto de transformar ideias em aplicativos e sites que as pessoas consigam usar no dia a dia.</p>
+      <p>Tenho aperfeiçoamento em Tecnologias Digitais na Educação e experiência ministrando cursos sobre ferramentas digitais, como criação de podcasts e plataformas interativas.</p>
+    </div>
+    <div class="facts">
+      <div><small>Desde 2025</small><b>Análise e Desenvolvimento de Sistemas</b><span>Graduação em andamento, UFCA</span></div>
+      <div><small>2020 a 2021</small><b>Tecnologias Digitais na Educação</b><span>Aperfeiçoamento de 180 h, UFC</span></div>
+      <div><small>2022</small><b>Design Thinking</b><span>Curso na Fundação Bradesco</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:14px;margin-top:40px}
+.skills small{display:block;font-family:"Atkinson Hyperlegible",system-ui,sans-serif;font-weight:400;font-size:13px;color:var(--mut);line-height:1.35}
+.skills div{background:var(--card);border-radius:14px;border-bottom:3px solid var(--sky);padding:18px 12px;text-align:center;font-weight:700;font-family:var(--disp);font-size:15px;display:grid;gap:10px;align-content:start;justify-items:center}
+.skills i{width:46px;height:46px;border-radius:12px;background:#1d3a6b;display:grid;place-items:center;font-style:normal;color:var(--sky);font-size:15px;font-weight:700}
+.skills .em{border-bottom-style:dashed;border-bottom-color:var(--line);color:var(--mut);font-weight:400;font-style:italic}
+</style>
+<section class="band" id="habilidades">
+  <div class="wrap">
+    <h2>Habilidades</h2>
+    <p class="lead">Linguagens, ferramentas e tecnologias que usei para criar os projetos deste portfólio, das mais usadas para as menos.</p>
+    <div class="skills" id="skills"></div>
+  </div>
+</section>
+
+<style>
+#projetos{background:var(--bg2)}
+.sub{font-family:var(--disp);font-size:22px;margin:48px 0 18px;display:flex;align-items:center;gap:14px}
+.sub::after{content:"";flex:1;height:1px;background:var(--line)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.6vw,32px)}
+.pc{display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line);transition:border-color .2s,translate .2s}
+.pc:hover{border-color:var(--sky);translate:0 -3px}
+.cover{aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden;position:relative}
+.pc .info{padding:22px 24px 24px;display:grid;gap:12px;flex:1;align-content:start}
+.pc .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.nm{display:flex;align-items:center;gap:12px}
+.ic{width:44px;height:44px;border-radius:11px;flex:none}
+.pc h3{font-size:21px}
+.pc p{color:var(--mut)}
+.st{font-size:13px;padding:3px 10px;border-radius:999px;background:#1d3a6b;color:var(--mut);font-weight:700}
+.st.on{background:#123f5c;color:#8fe3ff}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:8px;border:1px solid var(--line);color:var(--mut)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
+.acts .btn{min-height:44px;padding:8px 18px;font-size:16px}
+@media(max-width:720px){.cards{grid-template-columns:minmax(0,1fr)}}
+.ph{width:26%;aspect-ratio:9/18.5;background:#06142a;border-radius:20px;padding:2.4%;translate:0 16%;box-shadow:0 20px 34px -14px rgb(0 0 0/.6)}
+.ph>div,.bw>div{height:100%;background:#f4f8ff;overflow:hidden;display:flex;flex-direction:column;gap:8%;padding-bottom:8%}
+.ph>div{border-radius:15px}
+.bw{width:74%;aspect-ratio:16/10;background:#dbe6f7;border-radius:12px;padding-top:4.5%;translate:0 12%;box-shadow:0 20px 34px -14px rgb(0 0 0/.6);overflow:hidden}
+.ph img,.bw img{width:100%;height:100%;object-fit:cover}
+.hd{height:30%;flex:none}
+.ln{height:6px;border-radius:3px;background:#cfdcf0;margin-inline:12%}.ln.s{margin-right:42%}
+.bk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6%;margin-inline:9%;flex:1}.bk i{border-radius:8px;background:#e3ecf9}
+</style>
+<section class="band" id="projetos">
+  <div class="wrap">
+    <h2>Projetos</h2>
+    <p class="lead">Apps e sites que desenvolvi. Abra a página de cada projeto para conhecer os detalhes.</p>
+    <h3 class="sub" id="apps">Apps</h3>
+    <div class="cards" id="c-app"></div>
+    <h3 class="sub" id="sites">Sites</h3>
+    <div class="cards" id="c-site"></div>
+  </div>
+</section>
+
+<style>
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:40px}
+.ct>a,.ct>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;text-decoration:none;display:grid;gap:6px;align-content:start}
+.ct>a:hover{border-color:var(--sky)}
+.ct b{font-family:var(--disp)}
+.ct span{color:var(--mut);overflow-wrap:anywhere;font-size:16px}
+.ct button{justify-self:start;margin-top:6px;min-height:44px;padding:6px 16px;font-size:15px}
+#ok{min-height:22px;font-size:15px;color:#8fe3ff;text-align:center;margin-top:14px}
+</style>
+<section class="band" id="contato">
+  <div class="wrap">
+    <h2>Contato</h2>
+    <p class="lead">Quer saber mais sobre algum projeto ou conversar sobre uma ideia? Me escreva.</p>
+    <div class="ct" id="ct"></div>
+    <p id="ok" aria-live="polite"></p>
+  </div>
+</section>
+</main>
+
+<style>
+#page[hidden]{display:none}
+.ptop{overflow:hidden;background:radial-gradient(circle at 75% 50%,#143563 0,var(--bg) 62%)}
+.ptop .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:center}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;color:var(--sky);margin-bottom:14px}
+.kd{font-weight:700;font-size:15px;color:var(--mut)}
+.ptop .pic{width:84px;height:84px;border-radius:20px;margin-bottom:16px;box-shadow:0 12px 28px -10px rgb(0 0 0/.6)}
+.nota{font-size:14px;margin-top:12px;text-align:center;color:var(--mut)}
+.ptop h1{font-size:clamp(36px,5.4vw,56px);margin-top:8px}
+.ptop .res{font-size:clamp(17px,1.7vw,20px);margin-top:16px;max-width:46ch;color:var(--mut)}
+.ptop .cover{aspect-ratio:1.15;border-radius:26px}
+.ptop .ph{width:42%;translate:0 8%}.ptop .bw{width:90%;translate:0 6%}
+.pb .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(28px,5vw,72px)}
+.pb h2{font-size:clamp(23px,2.8vw,30px);margin-bottom:12px;text-align:left}
+.pb section+section{margin-top:40px}
+.pb p{color:var(--mut)}
+.feat{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.feat li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.ficha{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;align-self:start;display:grid;gap:16px}
+.ficha div b{display:block;font-size:14px;color:var(--mut);font-weight:400}
+.pb .telas{margin-top:clamp(48px,6vw,80px);display:block}.pb .telas h2{text-align:center;margin-bottom:22px}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;justify-content:safe center;scrollbar-width:none}.shots::-webkit-scrollbar{display:none}
+.shots>*{scroll-snap-align:start;flex:none}
+.sp{width:min(180px,56vw);aspect-ratio:9/19;border-radius:28px;background:#06142a;padding:9px;border:1px solid var(--line)}
+.sw{width:min(460px,84vw);aspect-ratio:16/10;border-radius:14px;background:#dbe6f7;padding:22px 0 0}
+.sp>div,.sw>div{height:100%;border-radius:20px;background:var(--card);display:grid;place-items:center;color:var(--mut);font-size:15px;text-align:center;padding:12px;border:2px dashed var(--line)}
+.sw>div{border-radius:0 0 14px 14px}
+.sp>div:has(img),.sw>div:has(img){padding:0;border:0;overflow:hidden}
+.sp img,.sw img{width:100%;height:100%;object-fit:cover;border-radius:20px}.sw img{border-radius:0 0 14px 14px}
+.sbtn{display:flex;gap:10px;margin-top:6px;justify-content:center}.sbtn[hidden]{display:none}
+.sbtn button{width:46px;padding:0}
+.pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;border-top:1px solid var(--line);padding-top:24px}
+.pn a{text-decoration:none;display:grid;gap:2px;padding:12px 0}
+.pn a span{color:var(--mut);font-size:15px}.pn a b{font-family:var(--disp);font-size:20px}
+.pn a:last-child{text-align:right}
+@media(max-width:820px){.ptop .wrap,.pb .wrap{grid-template-columns:minmax(0,1fr)}.ptop .cover{max-width:460px;width:100%;margin-inline:auto}}
+</style>
+<main id="page" hidden></main>
+
+<style>
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:15px;text-align:center}
+footer nav{justify-content:center;flex-wrap:wrap;margin-top:10px}
+</style>
+<footer class="band" style="padding-block:32px">
+  <div class="wrap">
+    <p>Obrigada pela visita ao meu portfólio.</p>
+    <nav aria-label="Rodapé"><a href="#sobre">Sobre</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></nav>
+  </div>
+</footer>
+
+<script>
+{
+/* ===== Seus dados =====
+   Campos vazios ("") aparecem como espaços reservados no site. */
+const contato={email:"smbarroso.dev@gmail.com",linkedin:"https://www.linkedin.com/in/sheila-barroso-8b8027459/",github:"https://github.com/smbarroso-dev",lattes:"http://lattes.cnpq.br/9926038274792538"};
+
+// Suas tecnologias, ex.: "HTML","CSS","JavaScript","React","Flutter","Figma"
+/* Habilidades: [nome, sigla do ícone, onde foi usada (opcional)].
+   Sem a lista de onde foi usada, ela é montada sozinha a partir das tecnologias de cada projeto. */
+const habilidades=[["Kotlin","Kt"],["Android Studio","AS",["CamLoc","EcoDenúncia"]],["CameraX","CX"],["WorkManager","WM"],["HTML","&lt;/&gt;"],["CSS","{ }"],["JavaScript","JS"],["Jetpack Compose","JC"],["Google Drive API","GD"],["Google Apps Script","GA"],["Google Sites","GS"],["Netlify","NF"]];
+
+/* Projetos. tipo: "app" ou "site".
+   telas: imagens das telas (ex.: "telas/app1-1.png"). A primeira vira a capa.
+   links: play (Google Play), appstore (App Store), web (endereço do site), repo (repositório, opcional). */
+const itens=[
+  {id:"app-1",tipo:"app",rotulo:"App 1",nome:"CamLoc",icone:"camloc/icone.png",versao:"1.0.0",ano:"2026",
+   resumo:"Fotos com autor, endereço, coordenadas e data e hora gravados na imagem, enviadas sozinhas para o seu Google Drive.",
+   descricao:"O CamLoc é um aplicativo Android para registrar fotos com a identificação de quem tirou, onde e quando. Essas informações ficam gravadas na própria imagem, como marca d'água, e as coordenadas também vão para os dados da foto, para que ela apareça no mapa do Google Drive e do Google Fotos. Cada foto salva é enviada automaticamente para o Google Drive da conta conectada, organizada em pastas por data. Sem internet, ela fica na fila e é enviada quando a conexão voltar, mesmo com o app fechado.",
+   publico:"",
+   recursos:["Marca d'água com autor, endereço (bairro, cidade e estado), coordenadas GPS e data e hora","Envio automático ao Google Drive, com fila para quando estiver sem internet","Fotos organizadas no Drive em pastas por data, dentro da pasta CamLoc","Galeria que mostra quais fotos já estão no Drive e um botão para sincronizar na hora","Geolocalização opcional: desligada, a foto sai só com autor e data e hora","Acesso restrito: o app só vê e altera, no seu Drive, os arquivos que ele mesmo criou"],
+   plataformas:"Android 7.0 ou superior",tecnologias:["Kotlin","CameraX","Google Drive API","WorkManager","Google Play Services"],
+   telas:["camloc/tela-inicio.jpg","camloc/tela-login.jpg","camloc/tela-dados.jpg","camloc/tela-camera.jpg","camloc/tela-galeria.jpg"],
+   notaTelas:"Telas ilustrativas, reproduzidas a partir do layout do app, com dados de exemplo.",
+   links:{drive:"https://drive.google.com/file/d/1gsQlxtImmoLOimkC5xwQC3a8ONztaCPM/view",repo:"https://github.com/smbarroso-dev/camloc"},cor:"#d32f2f"},
+  {id:"app-2",tipo:"app",rotulo:"App 2",nome:"EcoDenúncia",autoria:"Sheila Barroso, em equipe",icone:"ecodenuncia/icone.png",versao:"2.0",ano:"2026",
+   resumo:"Denúncias ambientais com fotos geolocalizadas, sem precisar criar conta, e um painel para quem acompanha cada caso.",
+   descricao:"O EcoDenúncia é um aplicativo Android para registrar danos ambientais, como desmatamento, queimadas e descarte irregular de lixo. Qualquer pessoa fotografa o local, classifica o dano e a gravidade e envia a denúncia, sem criar conta. As fotos saem com rua, bairro, cidade, data, hora e coordenadas gravadas na imagem. As denúncias chegam a uma central no Google, com planilha e pasta no Drive, que avisa os administradores por e-mail. No painel de administração, eles acompanham cada caso, veem todas as áreas no mapa e geram relatórios em PDF e Excel para os órgãos competentes.",
+   publico:"Moradores que querem denunciar um dano ambiental na sua cidade ou bairro, e a escola ou instituição responsável, que recebe as denúncias e as encaminha aos órgãos competentes.",
+   recursos:["Denúncia sem cadastro: basta informar nome, cidade e bairro","Fotos com rua, bairro, cidade, data, hora e coordenadas gravadas na imagem, com o celular em qualquer posição","Classificação do dano (desmatamento, queimada, lixo, esgoto e outros) e da gravidade","Mapa com as áreas já denunciadas, marcadas em vermelho","Envio automático para a central, com aviso por e-mail aos administradores, e fila quando estiver sem internet","Painel de administração com acesso por código enviado ao e-mail, status de cada denúncia e relatórios em PDF e Excel","Aviso de privacidade conforme a LGPD, com opção de apagar os próprios dados"],
+   plataformas:"Android 8.0 ou superior",tecnologias:["Kotlin","Jetpack Compose","CameraX","Room","OpenStreetMap","WorkManager","Google Apps Script"],
+   telas:["ecodenuncia/tela-entrada.jpg","ecodenuncia/tela-identificacao.jpg","ecodenuncia/tela-inicio.jpg","ecodenuncia/tela-classificacao.jpg"],
+   notaTelas:"Telas ilustrativas, reproduzidas a partir do código do app, com dados de exemplo.",
+   links:{drive:"https://drive.google.com/drive/folders/1OejBSolXUtSI4VAGnZ5yu1mwpBz-0xRl",repo:"https://github.com/smbarroso-dev/ecodenuncia"},cor:"#2E7D32"},
+  {id:"site-1",tipo:"site",rotulo:"Site 1",nome:"Valise: Rastros Evolutivos",ano:"2020",autoria:"Sheila Barroso, em equipe",
+   resumo:"Site que apresenta a Valise: Rastros Evolutivos, um acervo sobre a origem e a evolução humana, e dá acesso à sua exposição virtual.",
+   descricao:"Site feito no Google Sites para apresentar a Valise: Rastros Evolutivos, um acervo sobre a origem e a evolução do ser humano, e levar o visitante até a exposição virtual. Na página, a pessoa conhece o acervo, assina o livro de visitas para entrar na exposição e assiste a um vídeo com a Valise sendo usada. O acervo foi desenvolvido na França pelo Museu de História Natural, pelo Atelier Dexet Auger e pelo CENDOTEC; no Brasil, a produção e a divulgação são do CDCC da Universidade de São Paulo.",
+   publico:"",
+   recursos:["Apresentação do acervo e de quem o desenvolveu","Livro de visitas que dá acesso à exposição virtual","Vídeo de apresentação da Valise"],
+   plataformas:"Navegador, no computador e no celular",tecnologias:["Google Sites","YouTube"],
+   telas:["valise/tela-inicio.jpg","valise/tela-livro.jpg"],notaTelas:"Capturas de tela do site.",
+   links:{web:"https://sites.google.com/view/asaladecienciasexposicao/in%C3%ADcio?authuser=0",repo:""},cor:"#3a2f2b"},
+  {id:"site-2",tipo:"site",rotulo:"Site 2",nome:"Scientific Map",ano:"2021",
+   resumo:"Mapa gratuito dos museus, parques e centros de ciência de Fortaleza e região, para professores planejarem visitas com suas turmas.",
+   descricao:"O Scientific Map reúne em um só lugar, de graça, os espaços de ciência de Fortaleza e da região metropolitana, como museus, parques e centros de divulgação científica. O professor filtra os espaços por tema, vê no mapa qual fica mais perto da escola e abre o guia de cada um, com atividades, formato, custos, horários, contatos e materiais para usar antes ou depois da visita. A ideia nasceu no curso de Ciências Biológicas da UECE, a partir da pergunta de por que esses espaços aparecem tão pouco no planejamento das aulas.",
+   publico:"Professores de Ciências e Biologia que querem levar suas turmas a espaços de ciência ou incluir atividades remotas desses espaços nas aulas.",
+   recursos:["Mapa com os espaços de Fortaleza e região, com filtros por tema e por atividade remota","Guia de cada espaço com atividades, formato, custos, horários, contatos e materiais","Passo a passo em três etapas, do mapa ao agendamento da visita","Formulário para sugerir novos espaços"],
+   plataformas:"Navegador, no computador e no celular",tecnologias:["HTML","CSS","JavaScript","Netlify"],
+   telas:["scientificmap/tela-mapa.jpg","scientificmap/tela-como-usar.jpg"],notaTelas:"Capturas de tela do site.",
+   links:{web:"https://scientificmap.netlify.app/#inicio",repo:""},cor:"#c8102e"},
+  {id:"site-3",tipo:"site",rotulo:"Site 3",nome:"Portfólio de projetos",ano:"2026",
+   resumo:"Este site: uma vitrine dos meus apps e sites, com uma página própria para cada projeto.",
+   descricao:"Site que reúne os aplicativos e sites que desenvolvi. A página inicial apresenta quem sou, minha formação, minhas habilidades e os projetos, separados entre apps e sites. Cada projeto tem uma página própria, com descrição, público, principais recursos, galeria de telas, ficha técnica e o botão para baixar ou acessar. O visual segue uma paleta em azul-marinho e se adapta ao computador e ao celular.",
+   publico:"",
+   recursos:["Página própria para cada projeto, com endereço que pode ser compartilhado","Galeria de telas com navegação por setas","Ficha técnica e botões para baixar ou acessar cada projeto","Layout que se adapta ao computador e ao celular"],
+   plataformas:"Navegador, no computador e no celular",tecnologias:["HTML","CSS","JavaScript"],
+   telas:["portfolio/tela-inicio.jpg","portfolio/tela-projeto.jpg"],notaTelas:"Capturas de tela do site.",
+   links:{web:"https://smbarroso-dev.github.io/portfolio/",repo:"https://github.com/smbarroso-dev/portfolio"},cor:"#2f6fe0"}
+];
+
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const v=(val,label)=>val?esc(val):`<span class="slot">${label}</span>`;
+const nome=p=>p.nome?esc(p.nome):esc(p.rotulo);
+const tipoTxt=p=>p.tipo==="app"?"App mobile":"Site";
+const rotulos={play:"Baixar no Google Play",appstore:"Baixar na App Store",apk:"Baixar o APK para Android",drive:"Abrir no Google Drive",web:"Acessar o site"};
+const curtos={play:"Baixar",appstore:"Baixar",apk:"Baixar",drive:"Abrir no Drive",web:"Acessar"};
+const chaveAcesso=p=>chaves(p).find(k=>p.links[k]);
+const chaves=p=>Object.keys(p.links).filter(k=>k!=="repo");
+const acesso=p=>chaves(p).map(k=>p.links[k]).find(Boolean);
+const icone=(p,c)=>p.icone?`<img class="${c}" src="${esc(p.icone)}" alt="" width="96" height="96">`:"";
+const tela=(p,src)=>{
+  const inner=src?`<img src="${esc(src)}" alt="Tela de ${nome(p)}">`:`<span class="hd" style="background:${esc(p.cor)}"></span><span class="ln"></span><span class="ln s"></span><div class="bk"><i></i><i></i><i></i></div>`;
+  return p.tipo==="app"?`<div class="ph"><div>${inner}</div></div>`:`<div class="bw"><div>${inner}</div></div>`};
+const capa=p=>`<div class="cover" style="background:${esc(p.cor)}">${tela(p,p.telas[0])}</div>`;
+const ico={
+  in:'<svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7V21h-4z"/></svg>',
+  gh:'<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>',
+  mail:'<svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.3V17h16V7.3l-8 5.4z"/></svg>'
+};
+
+document.getElementById("soc").innerHTML=[
+  contato.linkedin&&`<a href="${esc(contato.linkedin)}" target="_blank" rel="noopener" aria-label="LinkedIn">${ico.in}</a>`,
+  contato.github&&`<a href="${esc(contato.github)}" target="_blank" rel="noopener" aria-label="GitHub">${ico.gh}</a>`,
+  `<a href="mailto:${esc(contato.email)}" aria-label="E-mail">${ico.mail}</a>`
+].filter(Boolean).join("");
+
+document.getElementById("skills").innerHTML=habilidades
+  .map(([n,sg,em])=>({n,sg,em:em||itens.filter(p=>p.tecnologias.includes(n)).map(p=>p.nome)}))
+  .sort((a,b)=>b.em.length-a.em.length)
+  .map(h=>`<div><i>${h.sg}</i>${esc(h.n)}</div>`).join("");
+
+const card=p=>{const url=acesso(p);
+  return `<article class="pc">${capa(p)}<div class="info"><div class="top"><span class="nm">${icone(p,"ic")}<h3>${nome(p)}</h3></span><span class="st${url?" on":""}">${url?"Disponível":"Em breve"}</span></div>
+  <p>${v(p.resumo,"Resumo do "+(p.tipo==="app"?"app":"site")+" em uma frase")}</p>
+  <div class="tags">${p.tecnologias.length?p.tecnologias.map(t=>`<span>${esc(t)}</span>`).join(""):'<span class="slot">Tecnologias usadas</span>'}</div>
+  <div class="acts"><a class="btn pri" href="#${p.id}">Ver página do ${p.tipo==="app"?"app":"site"}</a>${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${curtos[chaveAcesso(p)]}</a>`:""}${p.links.repo?`<a class="btn" href="${esc(p.links.repo)}" target="_blank" rel="noopener">Repositório</a>`:""}</div></div></article>`};
+document.getElementById("c-app").innerHTML=itens.filter(p=>p.tipo==="app").map(card).join("");
+document.getElementById("c-site").innerHTML=itens.filter(p=>p.tipo==="site").map(card).join("");
+
+const curto=u=>u.replace(/^https?:\/\/(www\.)?/,"");
+document.getElementById("ct").innerHTML=[
+  `<div><b>E-mail</b><span>${esc(contato.email)}</span><button class="btn" id="copy" type="button">Copiar e-mail</button></div>`,
+  contato.linkedin?`<a href="${esc(contato.linkedin)}" target="_blank" rel="noopener"><b>LinkedIn</b><span>${esc(curto(contato.linkedin))}</span></a>`:`<div><b>LinkedIn</b><span class="slot">Link do seu perfil</span></div>`,
+  contato.github?`<a href="${esc(contato.github)}" target="_blank" rel="noopener"><b>GitHub</b><span>${esc(curto(contato.github))}</span></a>`:`<div><b>GitHub</b><span class="slot">Link do seu perfil</span></div>`,
+  `<a href="${esc(contato.lattes)}" target="_blank" rel="noopener"><b>Currículo Lattes</b><span>${esc(curto(contato.lattes))}</span></a>`
+].join("");
+
+const botoes=p=>{
+  const b=(url,txt,pri)=>`<a class="btn${pri?" pri":""}" href="${esc(url)}" target="_blank" rel="noopener">${txt}</a>`;
+  const prontos=chaves(p).filter(k=>p.links[k]);
+  return (prontos.length?prontos.map(k=>b(p.links[k],rotulos[k],1)).join(""):`<span class="btn" aria-disabled="true">${p.tipo==="app"?"Download":"Link"} em breve</span>`)+(p.links.repo?b(p.links.repo,"Repositório"):"")};
+const pagina=p=>{
+  const i=itens.indexOf(p),ant=itens[(i+itens.length-1)%itens.length],prox=itens[(i+1)%itens.length];
+  const cheio=!!p.nome,mostra=val=>val||!cheio;
+  const n=cheio?0:(p.tipo==="app"?3:2),telas=Array.from({length:Math.max(n,p.telas.length)},(_,k)=>p.telas[k]);
+  const recursos=cheio?p.recursos.filter(Boolean):p.recursos;
+  return `<section class="band ptop"><div class="wrap"><div>
+    <a class="back" href="#${p.tipo==="app"?"apps":"sites"}">Voltar aos projetos</a>
+    ${icone(p,"pic")}
+    <div class="kd">${tipoTxt(p)}${p.versao?" · versão "+esc(p.versao):""}${p.ano?" · "+esc(p.ano):""}</div>
+    <h1>${nome(p)}</h1>
+    <p class="res">${v(p.resumo,"Resumo em uma frase: o que é e para quem é")}</p>
+    <div class="cta">${botoes(p)}</div></div>
+    ${capa(p)}
+  </div></section>
+  <section class="band pb" style="background:var(--bg2)"><div class="wrap"><div>
+    ${mostra(p.descricao)?`<section><h2>Sobre o projeto</h2><p>${v(p.descricao,"Conte a história do projeto: o problema, a ideia e como ele funciona")}</p></section>`:""}
+    ${mostra(p.publico)?`<section><h2>Para quem é</h2><p>${v(p.publico,"Quem vai usar e em que situação")}</p></section>`:""}
+    ${recursos.length?`<section><h2>Principais recursos</h2><ul class="feat">${recursos.map((r,k)=>`<li>${v(r,"Recurso "+(k+1))}</li>`).join("")}</ul></section>`:""}
+  </div>
+  <aside class="ficha"><h2 style="font-size:22px;margin:0">Ficha técnica</h2>
+    <div><b>Tipo</b>${tipoTxt(p)}</div>
+    <div><b>Onde usar</b>${esc(p.plataformas)}</div>
+    ${p.versao?`<div><b>Versão</b>${esc(p.versao)}</div>`:""}
+    <div><b>Ano</b>${v(p.ano,"Ano de lançamento")}</div>
+    <div><b>Tecnologias</b>${p.tecnologias.length?p.tecnologias.map(esc).join(", "):'<span class="slot">Ferramentas usadas</span>'}</div>
+    <div><b>Desenvolvimento</b>${esc(p.autoria||"Sheila Barroso")}</div>
+  </aside></div>
+  ${telas.length?`<div class="wrap telas"><h2>Telas</h2><div class="shots" id="shots" tabindex="0" aria-label="Telas do projeto">${telas.map((s,k)=>`<div class="${p.tipo==="app"?"sp":"sw"}"><div>${s?`<img src="${esc(s)}" alt="Tela ${k+1} de ${nome(p)}" loading="lazy">`:`Tela ${k+1}`}</div></div>`).join("")}</div>
+      <div class="sbtn"><button class="btn" type="button" id="sprev" aria-label="Tela anterior">‹</button><button class="btn" type="button" id="snext" aria-label="Próxima tela">›</button></div>${p.notaTelas?`<p class="nota">${esc(p.notaTelas)}</p>`:""}</div>`:""}
+  <div class="wrap" style="margin-top:clamp(40px,6vw,72px);display:block"><nav class="pn" aria-label="Outros projetos">
+    <a href="#${ant.id}"><span>Anterior</span><b>${nome(ant)}</b></a><a href="#${prox.id}"><span>Próximo</span><b>${nome(prox)}</b></a>
+  </nav></div></section>`};
+
+const home=document.getElementById("home"),page=document.getElementById("page"),baseTitle=document.title;
+const rota=()=>{
+  const h=decodeURIComponent(location.hash.slice(1)),p=itens.find(x=>x.id===h);
+  if(p){home.hidden=true;page.hidden=false;page.innerHTML=pagina(p);document.title=(p.nome||p.rotulo)+", Sheila Barroso";window.scrollTo(0,0);
+    const sh=document.getElementById("shots");
+    if(sh){const step=d=>sh.scrollBy({left:d*sh.clientWidth*.8,behavior:"smooth"});
+      document.getElementById("sprev").addEventListener("click",()=>step(-1));document.getElementById("snext").addEventListener("click",()=>step(1));
+      sh.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)});
+      const sb=document.querySelector(".sbtn"),ajusta=()=>{sb.hidden=sh.scrollWidth<=sh.clientWidth+2};ajusta();new ResizeObserver(ajusta).observe(sh)}
+  }else{page.hidden=true;page.innerHTML="";home.hidden=false;document.title=baseTitle;
+    const el=h&&document.getElementById(h);if(el&&h!=="inicio")el.scrollIntoView();else window.scrollTo(0,0)}};
+addEventListener("hashchange",rota);rota();
+
+const ok=document.getElementById("ok");
+document.getElementById("copy").addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText(contato.email);ok.textContent="E-mail copiado."}
+  catch{ok.textContent="Não foi possível copiar. Selecione o endereço acima."}});
+}
+</script>
+</body>
+</html>
